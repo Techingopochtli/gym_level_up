@@ -17,14 +17,6 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      [
-        "expo-image-picker",
-        {
-          "photosPermission": "Allow Gym Tracker to access your photos."
-        }
-      ]
-    ]
+    }
   }
 }

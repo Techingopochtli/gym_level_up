@@ -1,2 +1,51 @@
-/CONTEXT.md
-/CONTEXT.md:Zone.Identifier
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Backend - Python
+gym-tracker-backend/venv/
+gym-tracker-backend/__pycache__/
+gym-tracker-backend/*.py[cod]
+gym-tracker-backend/*$py.class
+gym-tracker-backend/*.so
+gym-tracker-backend/.Python
+gym-tracker-backend/env/
+gym-tracker-backend/.venv
+gym-tracker-backend/*.db
+gym-tracker-backend/*.db-journal
+gym-tracker-backend/.DS_Store
+gym-tracker-backend/.idea/
+gym-tracker-backend/*.log
+gym-tracker-backend/.pytest_cache/
+
+# Frontend - Node
+gym-tracker-app/node_modules/
+gym-tracker-app/.expo/
+gym-tracker-app/dist/
+gym-tracker-app/npm-debug.*
+gym-tracker-app/*.jks
+gym-tracker-app/*.p8
+gym-tracker-app/*.p12
+gym-tracker-app/*.key
+gym-tracker-app/*.mobileprovision
+gym-tracker-app/*.orig.*
+gym-tracker-app/web-build/
+gym-tracker-app/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
